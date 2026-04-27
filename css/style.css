@@ -1,0 +1,154 @@
+.container{
+    width: 1000px;
+    height: 600px;
+    background-color: white;
+    margin-left: 250px;
+    margin-right: 50px;
+    margin-top: 50px;
+    padding: 20px;
+}
+.option1{
+    width: 1000px;
+    height: 200px;
+    
+}
+.hh{
+    margin-top:12px;
+    margin-left:10px;
+    color:white;
+}
+.num1{
+    width: 1000px;
+    height: 50px;
+    background-color: rgb(62, 36, 164);
+    display: flex;
+}
+.num2{
+    width: 1000px;
+    height: 75px;
+    background-color: rgb(247, 239, 239);
+    display: flex;
+    gap:25px;
+}
+.god1{
+    width: 110px;
+    height: 30px;
+    border: 3px solid rgb(222, 213, 213);
+    padding-bottom: 18px;
+     margin-top: 10px;
+     margin-left: 140px;
+}
+.god2{
+    width: 160px;
+    height: 30px;
+    border: 3px solid rgb(222, 213, 213);
+    padding-bottom: 18px;
+    margin-top: 10px;
+}
+.god3{
+    width: 110px;
+    height: 30px;
+    border: 3px solid rgb(222, 213, 213);
+    padding-bottom: 18px;
+     margin-top: 10px;
+}
+.god4{
+    width: 110px;
+    height: 30px;
+    border: 3px solid rgb(222, 213, 213);
+    padding-bottom: 18px;
+     margin-top: 10px;
+}
+.god5{
+    width: 110px;
+    height: 30px;
+    border: 3px solid rgb(222, 213, 213);
+    padding-bottom: 18px;
+     margin-top: 10px;
+}
+span {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    font-family: sans-serif;
+    color: #826464; /* Couleur du texte assortie à vos traits */
+}
+
+span::before, 
+span::after {
+    content: "";      /* INDISPENSABLE : permet d'afficher le pseudo-élément */
+    flex: 1;          /* Permet au trait de prendre toute la place disponible */
+    height: 1px;      /* Épaisseur de la ligne */
+}
+
+span::before {
+    background: linear-gradient(to left, #826464, transparent);
+    margin-right: 50px;
+}
+
+span::after {
+    background: linear-gradient(to right, #642828, transparent);
+    margin-left: 155px;
+}
+
+.option2{
+    width: 1000px;
+    height: 400px;
+    
+}
+.numer2{
+    display: flex;
+}
+
+.numer3{
+    display: flex;
+}
+
+.numb{
+    width: 180px;
+    height: 200px;
+    background-color: white;
+    margin-left: 15px;
+    border: 3px solid rgb(238, 235, 231);
+    box-shadow: #642828;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 8px 20px rgba(0, 149, 121, 0.15);
+}
+
+.numbi{
+    width: 180px;
+    height: 200px;
+    background-color: white;
+    margin-left: 15px;
+    border: 3px solid rgb(238, 235, 231);
+    margin-top: 5px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 8px 20px rgba(0, 149, 121, 0.15);
+    
+}
+
+.nnn{
+    width: 180px;
+    height: 70px;
+    background-color: #3411cc;
+    padding-top: 10px;
+    text-align: center;
+    
+    
+}
+.he{
+    margin-left: 15px;
+}
+
+
+/*deuxieme container*/
+
+.container2{
+    width: 1000px;
+    height: 600px;
+    background-color: white;
+    margin-left: 250px;
+    margin-right: 50px;
+    margin-top: 50px;
+    padding: 20px;
+}
